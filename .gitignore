@@ -1,0 +1,33 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Backend
+**/target/
+**/.flattened-pom.xml
+*.log
+logs/
+
+# Frontend
+**/node_modules/
+admin/dist/
+admin/.eslintcache
+admin/src/types/auto-imports.d.ts
+admin/src/types/auto-components.d.ts
+
+# Local configuration and runtime data
+.env.local.override
+**/.env.local
+**/.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+runtime/
+runtime-data/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
